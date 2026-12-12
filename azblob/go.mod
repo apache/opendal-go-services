@@ -1,9 +1,9 @@
 module github.com/apache/opendal-go-services/azblob
 
-go 1.22.4
+go 1.25
 
 require (
-	github.com/klauspost/compress v1.17.9
+	github.com/klauspost/compress v1.20.2
 	github.com/stretchr/testify v1.9.0
 )
 
